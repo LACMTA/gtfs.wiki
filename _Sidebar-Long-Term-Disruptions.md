@@ -1,1 +1,2 @@
-Test
+What is the point at which a service disruption converts from short term to long term?
+How do we track disruptions that weren't created with an end date and make sure they get an end date or are converted to a long term disruption eventually?
